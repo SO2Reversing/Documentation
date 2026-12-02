@@ -1,3 +1,6 @@
+> The event code in the script part is described in [Script VM.md](Script%20VM.md).
+> The scene file layout, the script part and its message table, the glyph set and the text encoding are now documented in [Text/Text Formats.md](../Text/Text%20Formats.md#scene-files-3207---4333).
+
 
 It looks like the "Scene" files have the header 03000000
 

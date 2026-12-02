@@ -1,3 +1,5 @@
+> Party *n* is file **1405 + n** (parties 1 - 563 = files 1406 - 1968); battlefield *n* is file 1347 + n. How battles pick a party: [Battle Triggers.md](Battle%20Triggers.md).
+
 First 32bit word is file offset for image slz  
 second word is (?)  
 image section ends with FF FF FF FF  

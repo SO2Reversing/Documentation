@@ -1,0 +1,58 @@
+diff -ru aud/src/psf/peops/registers.cc psftrace/src/peops/registers.cc
+--- aud/src/psf/peops/registers.cc	2026-12-01 20:35:28.346092003 +1300
++++ psftrace/src/peops/registers.cc	2026-12-01 21:18:09.957187284 +1300
+@@ -56,8 +56,11 @@
+ // WRITE REGISTERS: called by main emu
+ ////////////////////////////////////////////////////////////////////////
+ 
++#include <cstdio>
++extern FILE *g_trace; extern long g_trace_frames; uint32_t trace_get_pc(); uint32_t trace_get_ra();
+ void SPUwriteRegister(u32 reg, u16 val)
+ {
++ if (g_trace) fprintf(g_trace, "%ld SPU %08x ra=%08x reg=%04x val=%04x\n", g_trace_frames, trace_get_pc(), trace_get_ra(), (unsigned)(reg & 0xffff), (unsigned)val);
+  const u32 r=reg&0xfff;
+  regArea[(r-0xc00)>>1] = val;
+ 
+diff -ru aud/src/psf/psx.cc psftrace/src/psx.cc
+--- aud/src/psf/psx.cc	2026-12-01 20:35:28.346876506 +1300
++++ psftrace/src/psx.cc	2026-12-01 21:21:32.447418634 +1300
+@@ -165,6 +165,31 @@
+ 
+ static mips_cpu_context mipscpu;
+ 
++// ---- trace hooks (added for SO2 sound driver tracing) ----
++#include <cstdio>
++FILE *g_trace = nullptr;
++long g_trace_frames = 0;
++static uint32_t g_watch[256]; static int g_nwatch = 0;
++extern "C++" void trace_add_watch(uint32_t a) { if (g_nwatch < 256) g_watch[g_nwatch++] = a; }
++uint32_t trace_get_pc() { return mipscpu.pc; }
++uint32_t trace_get_ra() { return mipscpu.r[31]; }
++static inline void trace_check_pc()
++{
++	if (!g_trace) return;
++	for (int i = 0; i < g_nwatch; i++)
++		if (g_watch[i] == mipscpu.pc) {
++			fprintf(g_trace, "%ld CALL %08x a0=%08x a1=%08x a2=%08x a3=%08x ra=%08x", g_trace_frames, mipscpu.pc,
++				mipscpu.r[4], mipscpu.r[5], mipscpu.r[6], mipscpu.r[7], mipscpu.r[31]);
++			if (mipscpu.pc == 0x8001f480) {   // SpuSetVoiceAttr(SpuVoiceAttr *attr): dump 0x40 bytes
++				uint32_t a = mipscpu.r[4] & 0x1fffff; fprintf(g_trace, " MEM");
++				for (int k = 0; k < 16; k++) fprintf(g_trace, " %08x", psx_ram[(a >> 2) + k]);
++			}
++			fprintf(g_trace, "\n");
++			break;
++		}
++}
++
++
+ static int mips_ICount = 0;
+ 
+ static uint32_t mips_mtc0_writemask[]=
+@@ -400,6 +425,7 @@
+ 
+ //		psx_hw_runcounters();
+ 
++		trace_check_pc();
+ 		mipscpu.op = cpu_readop32( mipscpu.pc );
+ 
+ #if 0

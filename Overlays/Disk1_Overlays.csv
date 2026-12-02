@@ -1,0 +1,37 @@
+File,Other copies on disc,Decompressed size (bytes),Load address,Runs during,Role,Confidence,Evidence
+1,,283604,8002f810,Standalone,Title / Continue menu,Known,Ghidra OVR1; PCSX log; file list
+3100,2576,313340,8002f810,Standalone,Main game (field) overlay,Known,Ghidra OVR2; PCSX log
+2129,,381148,8002f810,Standalone,Battle overlay,Known,Ghidra 'OVR - Battle'; loaded from main game at 80051a78
+3107,3788 (embedded); file 0 (embedded),85684,8002f810,Standalone,Full-screen movie (FMV) player,Inferred,MDEC video-decoder debug strings; loaded from main game at 8004b16c
+3103,"15 scene files incl. 3259,3313,3315,3655,3689,3755,3783,3798-3801,3832,3864,3892,3894; file 0 x8",85292,801e9000,Main game,In-game movie player (cutscene FMV),Inferred,MDEC strings; calls load_scene; embedded in scenes that play movies
+2982,,9248,8007e000,Main game,Camp menu screen (case 1),Known slot / role unknown,Camp-menu switch at 80034e6c; text 'BATTLES'
+3004,,25092,8007e000,Main game,Killer Moves menu (case 2),Known,Camp-menu switch; Ghidra
+3006,,15576,8007e000,Main game,Items menu (case 3),Known,Camp-menu switch; Ghidra; PCSX log
+3012,,12909,8007e000,Main game,Camp menu screen (case 4),Role unknown,Camp-menu switch
+3014,,12709,8007e000,Main game,Skills menu (case 5),Known,Camp-menu switch; text 'SKILL LV SP'
+2994,,13937,8007e000,Main game,Camp menu screen (case 6),Role unknown,Camp-menu switch; text 'FAVORITE'
+3016,,10372,8007e000,Main game,Camp menu screen (case 7),Role unknown,Camp-menu switch
+3018,,11004,8007e000,Main game,Camp menu screen (cases 8-10),Role unknown,Camp-menu switch
+2986,,15916,8007e000,Main game,Debug / cheat menu (cases 11-13),Inferred,"Text 'ALL ITEM12','SP MAX','ALL SLV MAX','HPZERO'"
+3022,,19560,8007e000,Main game,"Camp menu screen (case 14), probably text/name entry",Inferred,Contains full A-Z / a-z / digit character set
+2990,,19496,8007e000,Main game,"Customize / specialty menu (case 15, variant A)",Known,Camp-menu switch picks 2990 or 3008 from a character/specialty value (4 or 11 -> 2990)
+3008,,24980,8007e000,Main game,"Metalwork / specialty menu (case 15, variant B)",Known,Camp-menu switch; Ghidra
+3010,,24292,8007e000,Main game,Specialty menu (case 16),Inferred,Near-copy of 3008; text 'SPECIAL'
+2998,,19752,8007e000,Main game,Camp menu screen (case 17),Role unknown,Camp-menu switch; text 'BATTLES'
+3020,,5200,8007e000,Main game,Camp menu screen (case 19),Role unknown,Camp-menu switch
+3101,"3112-3174 (even numbers, 32 copies)",68976,8007e000,Main game,Camp menu case 20 (variant A),Role unknown,Switch picks 3101/3102 from a flag; text with party initials CR/RE/CE/BO/DI/PR; also referenced by battle
+3102,"4188 (embedded at 0x341C0), 4191, 4325 (embedded), 4328, 4332",71168,8007e000,Main game,Camp menu case 20 (variant B); copies sit in file sets chosen at main game 80061a40,Role unknown,Switch; main game sets file groups 4188-4191 / 4325-4328 / 4329-4332
+4329,(embedded at 203632),67780,8007e000,Unclear,Variant of 3102,Role unknown,Calls don't match main game or battle
+3001,,21269,80088000,Main game,Inventory 3D item model viewer,Known,Ghidra (unsaved names Inventory_Load_Model etc.); uses randMod; text 'up gold %d'
+2981,"2985, 2989, 2993, 2997",63912,800d1b28,Main game,Status / equipment screen with 3D model,Inferred,"Text 'ATK HIT MAG','DEF AVD'; Ghidra unsaved name Load3dmodelINV"
+3104,scene 3350 (embedded),1916,?,Main game,Scene-specific code module,Unknown,Small field-mode code
+3105,scene 3788 (embedded),3420,?,Main game,Scene-specific code module,Unknown,Small field-mode code; same scene also embeds the FMV player
+3106,scene 3346 (embedded),1168,?,Main game,Scene-specific code module,Unknown,Small field-mode code
+3108,"scenes 3591, 3805, 3806, 3808, 3809; file 0",2508,?,Main game,Scene-specific code module,Unknown,Small field-mode code
+3109,scene 3895 (embedded),2084,?,Main game,Scene-specific code module,Unknown,Small field-mode code
+1981,,11068,?,Battle,Battle module,Inferred,Calls into battle overlay; loaded via battle file list (1978-1984)
+1984,(second module at 33928),65880 + 15856,?,Battle,Battle module(s),Inferred,Text 'MESSAGE'; calls into battle overlay
+"2131,2133,2139,2143,2145,2147,2149,2151,2153,2155,2159",each file holds 4 copies,9643-16376,801ee000 / 801f2000 / 801f6000 / 801fa000,Battle,Battle effect modules (pre-linked for 4 x 16 KB slots),Inferred,Calls into battle overlay; the 4 copies differ only by base address
+"2135,2137,2141,2157",each file holds 4 copies,720-1324,?,Battle,Small battle effect modules,Inferred,Calls into battle overlay
+"2314-2320, 2420-2432",,3356-7771,?,Battle,Small battle modules,Inferred,Calls into battle overlay
+1405-1968 (306 files),,~1.7-13 KB,various,Battle,Code chunks inside enemy-party files (likely enemy AI/behaviour),Inferred,Calls into battle overlay

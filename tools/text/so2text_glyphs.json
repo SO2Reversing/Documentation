@@ -1,0 +1,1977 @@
+{
+"comment": "Star Ocean 2 (PS1, US) glyph bitmaps -> characters. Key: 24 bytes (12 rows x u16 LE, bit 15 = left pixel) as hex. Made from the system font (400 glyphs), the menu font in file 3007, and hand-labelled custom glyphs.",
+"glyphs": {
+"007800400040004000400040004000400040000000000000": {
+"char": "「",
+"from": "system font (scene 3207) glyph 0x0"
+},
+"000000000000000000000000000000000080004000200000": {
+"char": "、",
+"from": "system font (scene 3207) glyph 0x1"
+},
+"000000000000000000000000000000600090009000600000": {
+"char": "。",
+"from": "system font (scene 3207) glyph 0x2"
+},
+"0008800900fe0010803d0046008a001200200020801f0000": {
+"char": "を",
+"from": "system font (scene 3207) glyph 0x3"
+},
+"000000000020007c0020003c006a00a900b10062000c0000": {
+"char": "ぁ",
+"from": "system font (scene 3207) glyph 0x4"
+},
+"00000000000000800082008200810081009100a000400000": {
+"char": "ぃ",
+"from": "system font (scene 3207) glyph 0x5"
+},
+"00000000000000780000003800c400040004000800300000": {
+"char": "ぅ",
+"from": "system font (scene 3207) glyph 0x6"
+},
+"00000000000000380000007c0008001000380048008f0000": {
+"char": "ぇ",
+"from": "system font (scene 3207) glyph 0x7"
+},
+"000000000020002000f98020003e006100a100a1006e0000": {
+"char": "ぉ",
+"from": "system font (scene 3207) glyph 0x8"
+},
+"00000000000000040024003e00e100210016001000100000": {
+"char": "ゃ",
+"from": "system font (scene 3207) glyph 0x9"
+},
+"0000000000040044005e006500450055004e000400180000": {
+"char": "ゅ",
+"from": "system font (scene 3207) glyph 0xa"
+},
+"00000000000000080008000e000800080078008e00710000": {
+"char": "ょ",
+"from": "system font (scene 3207) glyph 0xb"
+},
+"00000000000000000000007e0001000100010002001c0000": {
+"char": "っ",
+"from": "system font (scene 3207) glyph 0xc"
+},
+"00000000000000200020006e003100210061002200240000": {
+"char": "ゎ",
+"from": "system font (scene 3207) glyph 0xd"
+},
+"001080ff0010003f80524092409440944098807000070000": {
+"char": "あ",
+"from": "system font (scene 3207) glyph 0xe"
+},
+"000000808080808040804080408040804050005000200000": {
+"char": "い",
+"from": "system font (scene 3207) glyph 0xf"
+},
+"006000180000003c00c20002000200020004000800700000": {
+"char": "う",
+"from": "system font (scene 3207) glyph 0x10"
+},
+"001e00000000007f00020004000c001200220042c0810000": {
+"char": "え",
+"from": "system font (scene 3207) glyph 0x11"
+},
+"00100010807e40100010003f805040904090409080630000": {
+"char": "お",
+"from": "system font (scene 3207) glyph 0x12"
+},
+"0020002080fc4022402220222042204200420094008c0000": {
+"char": "か",
+"from": "system font (scene 3207) glyph 0x13"
+},
+"000800ff000880ff00040004007e008200800080007c0000": {
+"char": "き",
+"from": "system font (scene 3207) glyph 0x14"
+},
+"000800100020004000800080004000200010000800040000": {
+"char": "く",
+"from": "system font (scene 3207) glyph 0x15"
+},
+"000100810081c09f008100810081008100810082001c0000": {
+"char": "け",
+"from": "system font (scene 3207) glyph 0x16"
+},
+"00000000007f0000000000000000008000800080807f0000": {
+"char": "こ",
+"from": "system font (scene 3207) glyph 0x17"
+},
+"0004000400ff00040002003e0043008100800040003e0000": {
+"char": "さ",
+"from": "system font (scene 3207) glyph 0x18"
+},
+"0000008000800080008000800080008100810042003c0000": {
+"char": "し",
+"from": "system font (scene 3207) glyph 0x19"
+},
+"00020002e0ff0002000e00120012000e0002000400180000": {
+"char": "す",
+"from": "system font (scene 3207) glyph 0x1a"
+},
+"0000002100210021e0ff00210021002600200020801f0000": {
+"char": "せ",
+"from": "system font (scene 3207) glyph 0x1b"
+},
+"0000803f000100060018c0ff000800100010000880070000": {
+"char": "そ",
+"from": "system font (scene 3207) glyph 0x1c"
+},
+"0020002000fc0020802700200040004000480088c0870000": {
+"char": "た",
+"from": "system font (scene 3207) glyph 0x1d"
+},
+"0010001080ff00100020003f8060804080000001001e0000": {
+"char": "ち",
+"from": "system font (scene 3207) glyph 0x1e"
+},
+"00000000000f80f040004000400080000003003c00000000": {
+"char": "つ",
+"from": "system font (scene 3207) glyph 0x1f"
+},
+"0000c00f00f2000400080008000800080008000480030000": {
+"char": "て",
+"from": "system font (scene 3207) glyph 0x20"
+},
+"0020002000200013001c00300040008000800040003f0000": {
+"char": "と",
+"from": "system font (scene 3207) glyph 0x21"
+},
+"0020002080f94020004100410041008f80914011000e0000": {
+"char": "な",
+"from": "system font (scene 3207) glyph 0x22"
+},
+"00000080c08f008000800080008000880088c08700000000": {
+"char": "に",
+"from": "system font (scene 3207) glyph 0x23"
+},
+"00040044804f40542064204820a82090a0994062a0010000": {
+"char": "ぬ",
+"from": "system font (scene 3207) glyph 0x24"
+},
+"0020002080f7402840304060406040a0c0a34024a0230000": {
+"char": "ね",
+"from": "system font (scene 3207) glyph 0x25"
+},
+"0000001f8024404420442084208820884090806000030000": {
+"char": "の",
+"from": "system font (scene 3207) glyph 0x26"
+},
+"80008080e08f80808080808080808087c088a08800870000": {
+"char": "は",
+"from": "system font (scene 3207) glyph 0x27"
+},
+"000080f88010c020c040a080a080008100810042003c0000": {
+"char": "ひ",
+"from": "system font (scene 3207) glyph 0x28"
+},
+"0018000600000008000840484044208220820022001c0000": {
+"char": "ふ",
+"from": "system font (scene 3207) glyph 0x29"
+},
+"000000000008001400220041808040002000000000000000": {
+"char": "へ",
+"from": "system font (scene 3207) glyph 0x2a"
+},
+"0000c08f80808080e08f8080808080808087c08820870000": {
+"char": "ほ",
+"from": "system font (scene 3207) glyph 0x2b"
+},
+"0008000880ff00080008007f00080008007c008b80700000": {
+"char": "ま",
+"from": "system font (scene 3207) glyph 0x2c"
+},
+"0000003c000480088008803ec051a09080a000c100060000": {
+"char": "み",
+"from": "system font (scene 3207) glyph 0x2d"
+},
+"0010001040fc2010007000900090006040204020801f0000": {
+"char": "む",
+"from": "system font (scene 3207) glyph 0x2e"
+},
+"00020042805f4062204420a420a8209040a8c04000030000": {
+"char": "め",
+"from": "system font (scene 3207) glyph 0x2f"
+},
+"00100090007c002000a0007d8020802080208010000f0000": {
+"char": "も",
+"from": "system font (scene 3207) glyph 0x30"
+},
+"000000210021c02f20f020102010c0110008000800080000": {
+"char": "や",
+"from": "system font (scene 3207) glyph 0x31"
+},
+"00020082008f80b240c240c240828092008f000400180000": {
+"char": "ゆ",
+"from": "system font (scene 3207) glyph 0x32"
+},
+"000800080008800f0008000800080008007c008b80700000": {
+"char": "よ",
+"from": "system font (scene 3207) glyph 0x33"
+},
+"0038000600400040005e006180c0808080000001001e0000": {
+"char": "ら",
+"from": "system font (scene 3207) glyph 0x34"
+},
+"0002008200820082008200a200c200020002000400380000": {
+"char": "り",
+"from": "system font (scene 3207) glyph 0x35"
+},
+"0000007c00080010003e00418080800080180025001e0000": {
+"char": "る",
+"from": "system font (scene 3207) glyph 0x36"
+},
+"0020002000f7802880308060806080a080a0a02040200000": {
+"char": "れ",
+"from": "system font (scene 3207) glyph 0x37"
+},
+"0000007c00080010003e00418080800080000001003e0000": {
+"char": "ろ",
+"from": "system font (scene 3207) glyph 0x38"
+},
+"0020002080f7402820302060206040a040a0802000230000": {
+"char": "わ",
+"from": "system font (scene 3207) glyph 0x39"
+},
+"000000040008000800100010003c20222042404280810000": {
+"char": "ん",
+"from": "system font (scene 3207) glyph 0x3a"
+},
+"4021402100fc8022402220222042204200420094008c0000": {
+"char": "が",
+"from": "system font (scene 3207) glyph 0x3b"
+},
+"800a80fe000880ff00040004007e008200800080007c0000": {
+"char": "ぎ",
+"from": "system font (scene 3207) glyph 0x3c"
+},
+"000800100025004500800080004000200010000800040000": {
+"char": "ぐ",
+"from": "system font (scene 3207) glyph 0x3d"
+},
+"a000a0810081c09f008100810081008100810082000c0000": {
+"char": "げ",
+"from": "system font (scene 3207) glyph 0x3e"
+},
+"40014001007e0000000000000000008000800080807f0000": {
+"char": "ご",
+"from": "system font (scene 3207) glyph 0x3f"
+},
+"4009400900fe00040002003e0043008100800040003e0000": {
+"char": "ざ",
+"from": "system font (scene 3207) glyph 0x40"
+},
+"0000008a008a0080008000800080008100810042003c0000": {
+"char": "じ",
+"from": "system font (scene 3207) glyph 0x41"
+},
+"a002a0020002e0ff0002000e0012000e0002000400180000": {
+"char": "ず",
+"from": "system font (scene 3207) glyph 0x42"
+},
+"a000a02000210021e0ff00210021002600200020801f0000": {
+"char": "ぜ",
+"from": "system font (scene 3207) glyph 0x43"
+},
+"0000003fa002a0040018e0ff000800100010000880070000": {
+"char": "ぞ",
+"from": "system font (scene 3207) glyph 0x44"
+},
+"4021402100fc0020802700200040004000480088c0870000": {
+"char": "だ",
+"from": "system font (scene 3207) glyph 0x45"
+},
+"4011401100fe00100020003f8060804080000001001e0000": {
+"char": "ぢ",
+"from": "system font (scene 3207) glyph 0x46"
+},
+"40014001001c00e380008000800000010006003800000000": {
+"char": "づ",
+"from": "system font (scene 3207) glyph 0x47"
+},
+"0000c00f00f2400440090009000800080008000480030000": {
+"char": "で",
+"from": "system font (scene 3207) glyph 0x48"
+},
+"4021402100200013001c00300040008000800040003f0000": {
+"char": "ど",
+"from": "system font (scene 3207) glyph 0x49"
+},
+"a000a0810081c09f008100810081008f80914091008e0000": {
+"char": "ば",
+"from": "system font (scene 3207) glyph 0x4a"
+},
+"a000a0f800108020c040c080a080208100810042003c0000": {
+"char": "び",
+"from": "system font (scene 3207) glyph 0x4b"
+},
+"0018a006a0000008000840484044208220820022001c0000": {
+"char": "ぶ",
+"from": "system font (scene 3207) glyph 0x4c"
+},
+"000040014009001400220041808040002000000000000000": {
+"char": "べ",
+"from": "system font (scene 3207) glyph 0x4d"
+},
+"a000a0800080c08f8080e08f808080808087c08820870000": {
+"char": "ぼ",
+"from": "system font (scene 3207) glyph 0x4e"
+},
+"4000a0814081809f008100810081008f80914091008e0000": {
+"char": "ぱ",
+"from": "system font (scene 3207) glyph 0x4f"
+},
+"4000a0f840108020c040c080a080208100810042003c0000": {
+"char": "ぴ",
+"from": "system font (scene 3207) glyph 0x50"
+},
+"00184006a0004008000840484044208220820022001c0000": {
+"char": "ぷ",
+"from": "system font (scene 3207) glyph 0x51"
+},
+"000080004009801400220041808040002000000000000000": {
+"char": "ぺ",
+"from": "system font (scene 3207) glyph 0x52"
+},
+"4000a0804080c08f8080e08f808080808087c08820870000": {
+"char": "ぽ",
+"from": "system font (scene 3207) glyph 0x53"
+},
+"0000807f80008000807f8000000100010002000c00300000": {
+"char": "ヲ",
+"from": "system font (scene 3207) glyph 0x54"
+},
+"000000000000000000ff0001001200140010002000400000": {
+"char": "ァ",
+"from": "system font (scene 3207) glyph 0x55"
+},
+"000000000000000200040008003800c80008000800080000": {
+"char": "ィ",
+"from": "system font (scene 3207) glyph 0x56"
+},
+"00000000000000080008007f0041004100010002000c0000": {
+"char": "ゥ",
+"from": "system font (scene 3207) glyph 0x57"
+},
+"00000000000000000000007c00100010001000fe00000000": {
+"char": "ェ",
+"from": "system font (scene 3207) glyph 0x58"
+},
+"0000000000000004000400ff000c0014002400c4000c0000": {
+"char": "ォ",
+"from": "system font (scene 3207) glyph 0x59"
+},
+"00000000000000100010001f007100120008000800080000": {
+"char": "ャ",
+"from": "system font (scene 3207) glyph 0x5a"
+},
+"00000000000000000000007c00040004000400ff00000000": {
+"char": "ュ",
+"from": "system font (scene 3207) glyph 0x5b"
+},
+"000000000000000000fc000400fc0004000400fc00040000": {
+"char": "ョ",
+"from": "system font (scene 3207) glyph 0x5c"
+},
+"000000000000000000220092004200040004000800300000": {
+"char": "ッ",
+"from": "system font (scene 3207) glyph 0x5d"
+},
+"00000000000000000040c03f000000000000000000000000": {
+"char": "ー",
+"from": "system font (scene 3207) glyph 0x5e"
+},
+"0000c0ff400080000009000a000800080010001000200000": {
+"char": "ア",
+"from": "system font (scene 3207) glyph 0x5f"
+},
+"8000000100020004000c003400c400040004000400040000": {
+"char": "イ",
+"from": "system font (scene 3207) glyph 0x60"
+},
+"00040004c07f4040404040404040800080000003001c0000": {
+"char": "ウ",
+"from": "system font (scene 3207) glyph 0x61"
+},
+"00000000807f000800080008000800080008c0ff00000000": {
+"char": "エ",
+"from": "system font (scene 3207) glyph 0x62"
+},
+"00010001c0ff0003000500090011002100c1000100070000": {
+"char": "オ",
+"from": "system font (scene 3207) glyph 0x63"
+},
+"0010001080ff801080108010801080208020804000870000": {
+"char": "カ",
+"from": "system font (scene 3207) glyph 0x64"
+},
+"000400040004c07f00040004e0ff00020002000200020000": {
+"char": "キ",
+"from": "system font (scene 3207) glyph 0x65"
+},
+"00100010801f802080400081000100020004001800600000": {
+"char": "ク",
+"from": "system font (scene 3207) glyph 0x66"
+},
+"00200020c03f004200420082000200040004000800300000": {
+"char": "ケ",
+"from": "system font (scene 3207) glyph 0x67"
+},
+"00000000000080ff8000800080008000800080ff80000000": {
+"char": "コ",
+"from": "system font (scene 3207) glyph 0x68"
+},
+"000000210021e0ff002100210021000100010002001c0000": {
+"char": "サ",
+"from": "system font (scene 3207) glyph 0x69"
+},
+"000000600010400040c08020000100020004001800600000": {
+"char": "シ",
+"from": "system font (scene 3207) glyph 0x6a"
+},
+"0000007f00010001000200020004000a0011802040c00000": {
+"char": "ス",
+"from": "system font (scene 3207) glyph 0x6b"
+},
+"000000200020c02740f880200021002200200020c01f0000": {
+"char": "セ",
+"from": "system font (scene 3207) glyph 0x6c"
+},
+"000000008080804080408000000100010002000c00300000": {
+"char": "ソ",
+"from": "system font (scene 3207) glyph 0x6d"
+},
+"00100010001f002100410099000600020005001800e00000": {
+"char": "タ",
+"from": "system font (scene 3207) glyph 0x6e"
+},
+"00008003007c00040004c0ff000400040004000800300000": {
+"char": "チ",
+"from": "system font (scene 3207) glyph 0x6f"
+},
+"000000100088804880408000000100010002000c00300000": {
+"char": "ツ",
+"from": "system font (scene 3207) glyph 0x70"
+},
+"0000807f00000000c0ff0004000400040004000800300000": {
+"char": "テ",
+"from": "system font (scene 3207) glyph 0x71"
+},
+"00400040004000400070004c004000400040004000400000": {
+"char": "ト",
+"from": "system font (scene 3207) glyph 0x72"
+},
+"0000000400040004c0ff0004000400080008001000600000": {
+"char": "ナ",
+"from": "system font (scene 3207) glyph 0x73"
+},
+"00000000807f000000000000000000000000c0ff00000000": {
+"char": "ニ",
+"from": "system font (scene 3207) glyph 0x74"
+},
+"0000807f800080000031000d000200058008003000c00000": {
+"char": "ヌ",
+"from": "system font (scene 3207) glyph 0x75"
+},
+"00040004807f000100020004801d40e40004000400040000": {
+"char": "ネ",
+"from": "system font (scene 3207) glyph 0x76"
+},
+"00000002000200020004000400080010002000c000000000": {
+"char": "ノ",
+"from": "system font (scene 3207) glyph 0x77"
+},
+"000000000021802080204020402040404040408000000000": {
+"char": "ハ",
+"from": "system font (scene 3207) glyph 0x78"
+},
+"000000800080008700f800800080008000800080007f0000": {
+"char": "ヒ",
+"from": "system font (scene 3207) glyph 0x79"
+},
+"0000000080ff800080008000000100010002000c00700000": {
+"char": "フ",
+"from": "system font (scene 3207) glyph 0x7a"
+},
+"000000000000001800240042008180004000000000000000": {
+"char": "ヘ",
+"from": "system font (scene 3207) glyph 0x7b"
+},
+"00040004c07f000400040015801440244044000400040000": {
+"char": "ホ",
+"from": "system font (scene 3207) glyph 0x7c"
+},
+"00000000c0ff400080000001002200140008000400040000": {
+"char": "マ",
+"from": "system font (scene 3207) glyph 0x7d"
+},
+"00000078000600000070000c0000000000f0000e00000000": {
+"char": "ミ",
+"from": "system font (scene 3207) glyph 0x7e"
+},
+"00000008000800080010801080104020c02320fc20000000": {
+"char": "ム",
+"from": "system font (scene 3207) glyph 0x7f"
+},
+"00000001000100010062001a0004000a0011002000c00000": {
+"char": "メ",
+"from": "system font (scene 3207) glyph 0x80"
+},
+"0000807f000800080008c0ff000800080008000880070000": {
+"char": "モ",
+"from": "system font (scene 3207) glyph 0x81"
+},
+"00100010e01f20f040088008000800040004000400040000": {
+"char": "ヤ",
+"from": "system font (scene 3207) glyph 0x82"
+},
+"00000000803f800080008000000100010001e0ff00000000": {
+"char": "ユ",
+"from": "system font (scene 3207) glyph 0x83"
+},
+"0000000000ff0001000100ff00010001000100ff00010000": {
+"char": "ヨ",
+"from": "system font (scene 3207) glyph 0x84"
+},
+"0000007f0000000080ff8000800000010001000600380000": {
+"char": "ラ",
+"from": "system font (scene 3207) glyph 0x85"
+},
+"000000820082008200820082008200840004001800600000": {
+"char": "リ",
+"from": "system font (scene 3207) glyph 0x86"
+},
+"000000040024002400242024202440248044004500860000": {
+"char": "ル",
+"from": "system font (scene 3207) glyph 0x87"
+},
+"000000400040004000408040804000410042004c00700000": {
+"char": "レ",
+"from": "system font (scene 3207) glyph 0x88"
+},
+"000080ff80808080808080808080808080ff808000000000": {
+"char": "ロ",
+"from": "system font (scene 3207) glyph 0x89"
+},
+"0000c07f4040404040404040800080000001000600180000": {
+"char": "ワ",
+"from": "system font (scene 3207) glyph 0x8a"
+},
+"000000c00020800080008000000100020004001800e00000": {
+"char": "ン",
+"from": "system font (scene 3207) glyph 0x8b"
+},
+"a000a0040004c07f404040404040800080000003001c0000": {
+"char": "ヴ",
+"from": "system font (scene 3207) glyph 0x8c"
+},
+"40114011001080ff80108010801080208020804000870000": {
+"char": "ガ",
+"from": "system font (scene 3207) glyph 0x8d"
+},
+"a004a0040004c07f00040004e0ff00020002000200020000": {
+"char": "ギ",
+"from": "system font (scene 3207) glyph 0x8e"
+},
+"401140110020803f80408080000100010002000c00700000": {
+"char": "グ",
+"from": "system font (scene 3207) glyph 0x8f"
+},
+"a010a0100020c03f00410081000100020002000c00300000": {
+"char": "ゲ",
+"from": "system font (scene 3207) glyph 0x90"
+},
+"40014001000080ff8000800080008000800080ff80000000": {
+"char": "ゴ",
+"from": "system font (scene 3207) glyph 0x91"
+},
+"a000a0200021c0ff002100210021000100010002001c0000": {
+"char": "ザ",
+"from": "system font (scene 3207) glyph 0x92"
+},
+"400140610010400040c08020000100020004001800600000": {
+"char": "ジ",
+"from": "system font (scene 3207) glyph 0x93"
+},
+"a000a000007f0001000200020004000a0011802040c00000": {
+"char": "ズ",
+"from": "system font (scene 3207) glyph 0x94"
+},
+"a000a0200020c02740f880200021002200200020c01f0000": {
+"char": "ゼ",
+"from": "system font (scene 3207) glyph 0x95"
+},
+"400140010080804080408000000100010002000c00300000": {
+"char": "ゾ",
+"from": "system font (scene 3207) glyph 0x96"
+},
+"401140110020003f00410099000500020005001800e00000": {
+"char": "ダ",
+"from": "system font (scene 3207) glyph 0x97"
+},
+"80000003a07ca0040004e0ff000400040004000800300000": {
+"char": "ヂ",
+"from": "system font (scene 3207) glyph 0x98"
+},
+"400140110088804880408000000100010002000c00300000": {
+"char": "ヅ",
+"from": "system font (scene 3207) glyph 0x99"
+},
+"a000a07e00000000c0ff0004000400040004000800300000": {
+"char": "デ",
+"from": "system font (scene 3207) glyph 0x9a"
+},
+"0040004a004a00400070004c004000400040004000400000": {
+"char": "ド",
+"from": "system font (scene 3207) glyph 0x9b"
+},
+"a000a0000020002180208020402040404040408000000000": {
+"char": "バ",
+"from": "system font (scene 3207) glyph 0x9c"
+},
+"800280820080008700f800800080008000800080007f0000": {
+"char": "ビ",
+"from": "system font (scene 3207) glyph 0x9d"
+},
+"40014001000080ff80008000000100010002000c00700000": {
+"char": "ブ",
+"from": "system font (scene 3207) glyph 0x9e"
+},
+"000000004001401900240042008180004000000000000000": {
+"char": "ベ",
+"from": "system font (scene 3207) glyph 0x9f"
+},
+"40094009000880ff0008002a002980488088000800080000": {
+"char": "ボ",
+"from": "system font (scene 3207) glyph 0xa0"
+},
+"4000a0004020002180208020402040404040408000000000": {
+"char": "パ",
+"from": "system font (scene 3207) glyph 0xa1"
+},
+"000180820081008600f800800080008000800080007f0000": {
+"char": "ピ",
+"from": "system font (scene 3207) glyph 0xa2"
+},
+"80004001800080ff80008000000100010002000c00700000": {
+"char": "プ",
+"from": "system font (scene 3207) glyph 0xa3"
+},
+"000000008000401980240042008180004000000000000000": {
+"char": "ペ",
+"from": "system font (scene 3207) glyph 0xa4"
+},
+"80084009800880ff0008002a002980488088000800080000": {
+"char": "ポ",
+"from": "system font (scene 3207) glyph 0xa5"
+},
+"0000000000000020002000fe0022002200220042008c0000": {
+"char": "ヵ",
+"from": "system font (scene 3207) glyph 0xa6"
+},
+"00000000000000200020003f004400440004000800100000": {
+"char": "ヶ",
+"from": "system font (scene 3207) glyph 0xa7"
+},
+"0000000000000000007f0041004100410002000400180000": {
+"char": "ヮ",
+"from": "system font (scene 3207) glyph 0xa8"
+},
+"000000700088008800880088008800880088008800700000": {
+"char": "0",
+"from": "system font (scene 3207) glyph 0xa9"
+},
+"000000200060002000200020002000200020002000200000": {
+"char": "1",
+"from": "system font (scene 3207) glyph 0xaa"
+},
+"000000700088008800080010001000200040008000f80000": {
+"char": "2",
+"from": "system font (scene 3207) glyph 0xab"
+},
+"000000700088008800080030000800080088008800700000": {
+"char": "3",
+"from": "system font (scene 3207) glyph 0xac"
+},
+"0000003000300050005000900090009000f8001000100000": {
+"char": "4",
+"from": "system font (scene 3207) glyph 0xad"
+},
+"000000f800800080008000f0000800080008008800700000": {
+"char": "5",
+"from": "system font (scene 3207) glyph 0xae"
+},
+"0000007000880080008000f0008800880088008800700000": {
+"char": "6",
+"from": "system font (scene 3207) glyph 0xaf"
+},
+"000000f80008001000100020002000200020002000200000": {
+"char": "7",
+"from": "system font (scene 3207) glyph 0xb0"
+},
+"000000700088008800880070008800880088008800700000": {
+"char": "8",
+"from": "system font (scene 3207) glyph 0xb1"
+},
+"000000700088008800880088007800080088008800700000": {
+"char": "9",
+"from": "system font (scene 3207) glyph 0xb2"
+},
+"0000000000000000000000f8000000000000000000000000": {
+"char": "-",
+"from": "system font (scene 3207) glyph 0xb3"
+},
+"0000000000000000000000000000000000c000c000000000": {
+"char": ".",
+"from": "system font (scene 3207) glyph 0xb4"
+},
+"000000180024002400240042007e00420042004200420000": {
+"char": "A",
+"from": "system font (scene 3207) glyph 0xb5"
+},
+"0000007c004200420042007c0042004200420042007c0000": {
+"char": "B",
+"from": "system font (scene 3207) glyph 0xb6"
+},
+"0000001c00220040004000400040004000400022001c0000": {
+"char": "C",
+"from": "system font (scene 3207) glyph 0xb7"
+},
+"000000780044004200420042004200420042004400780000": {
+"char": "D",
+"from": "system font (scene 3207) glyph 0xb8"
+},
+"0000007c00400040004000780040004000400040007c0000": {
+"char": "E",
+"from": "system font (scene 3207) glyph 0xb9"
+},
+"0000007c0040004000400078004000400040004000400000": {
+"char": "F",
+"from": "system font (scene 3207) glyph 0xba"
+},
+"0000003c004200800080009e0082008200820042003e0000": {
+"char": "G",
+"from": "system font (scene 3207) glyph 0xbb"
+},
+"00000042004200420042007e004200420042004200420000": {
+"char": "H",
+"from": "system font (scene 3207) glyph 0xbc"
+},
+"000000e00040004000400040004000400040004000e00000": {
+"char": "I",
+"from": "system font (scene 3207) glyph 0xbd"
+},
+"0000000e0004000400040004000400440044004400380000": {
+"char": "J",
+"from": "system font (scene 3207) glyph 0xbe"
+},
+"000000440044004800500060006000500048004400440000": {
+"char": "K",
+"from": "system font (scene 3207) glyph 0xbf"
+},
+"000000400040004000400040004000400040004000780000": {
+"char": "L",
+"from": "system font (scene 3207) glyph 0xc0"
+},
+"000000410041006300630055005500490049004100410000": {
+"char": "M",
+"from": "system font (scene 3207) glyph 0xc1"
+},
+"000000420062006200520052004a004a0046004600420000": {
+"char": "N",
+"from": "system font (scene 3207) glyph 0xc2"
+},
+"000000380044008200820082008200820082004400380000": {
+"char": "O",
+"from": "system font (scene 3207) glyph 0xc3"
+},
+"000000780044004400440078004000400040004000400000": {
+"char": "P",
+"from": "system font (scene 3207) glyph 0xc4"
+},
+"0000003800440082008200820082008200ba0044003a0000": {
+"char": "Q",
+"from": "system font (scene 3207) glyph 0xc5"
+},
+"0000007c004200420042007c004200420042004200420000": {
+"char": "R",
+"from": "system font (scene 3207) glyph 0xc6"
+},
+"000000780084008000800078000400040004008400780000": {
+"char": "S",
+"from": "system font (scene 3207) glyph 0xc7"
+},
+"000000fe0010001000100010001000100010001000100000": {
+"char": "T",
+"from": "system font (scene 3207) glyph 0xc8"
+},
+"0000004200420042004200420042004200420042003c0000": {
+"char": "U",
+"from": "system font (scene 3207) glyph 0xc9"
+},
+"000000810081008100420042004200240024002400180000": {
+"char": "V",
+"from": "system font (scene 3207) glyph 0xca"
+},
+"000080888088808880880055005500550022002200220000": {
+"char": "W",
+"from": "system font (scene 3207) glyph 0xcb"
+},
+"000000820082004400280010001000280044008200820000": {
+"char": "X",
+"from": "system font (scene 3207) glyph 0xcc"
+},
+"000000820082004400440028002800100010001000100000": {
+"char": "Y",
+"from": "system font (scene 3207) glyph 0xcd"
+},
+"000000fc0004000800100010002000400040008000fc0000": {
+"char": "Z",
+"from": "system font (scene 3207) glyph 0xce"
+},
+"000000000000000000000070000800780088008800780000": {
+"char": "a",
+"from": "system font (scene 3207) glyph 0xcf"
+},
+"0000008000800080008000f0008800880088008800f00000": {
+"char": "b",
+"from": "system font (scene 3207) glyph 0xd0"
+},
+"000000000000000000000070008800800080008800700000": {
+"char": "c",
+"from": "system font (scene 3207) glyph 0xd1"
+},
+"000000080008000800080078008800880088008800780000": {
+"char": "d",
+"from": "system font (scene 3207) glyph 0xd2"
+},
+"000000000000000000000070008800f80080008800700000": {
+"char": "e",
+"from": "system font (scene 3207) glyph 0xd3"
+},
+"0000002000400040004000e0004000400040004000400000": {
+"char": "f",
+"from": "system font (scene 3207) glyph 0xd4"
+},
+"00000000000000000000007800900060004000f800880070": {
+"char": "g",
+"from": "system font (scene 3207) glyph 0xd5"
+},
+"0000008000800080008000b000c800880088008800880000": {
+"char": "h",
+"from": "system font (scene 3207) glyph 0xd6"
+},
+"000000400040000000000040004000400040004000400000": {
+"char": "i",
+"from": "system font (scene 3207) glyph 0xd7"
+},
+"000000400040000000000040004000400040004000400080": {
+"char": "j",
+"from": "system font (scene 3207) glyph 0xd8"
+},
+"00000080008000800088009000a000c000a0009000880000": {
+"char": "k",
+"from": "system font (scene 3207) glyph 0xd9"
+},
+"000000400040004000400040004000400040004000400000": {
+"char": "l",
+"from": "system font (scene 3207) glyph 0xda"
+},
+"00000000000000000000005a006d00490049004900490000": {
+"char": "m",
+"from": "system font (scene 3207) glyph 0xdb"
+},
+"0000000000000000000000b000c800880088008800880000": {
+"char": "n",
+"from": "system font (scene 3207) glyph 0xdc"
+},
+"000000000000000000000070008800880088008800700000": {
+"char": "o",
+"from": "system font (scene 3207) glyph 0xdd"
+},
+"0000000000000000000000f000880088008800f000800080": {
+"char": "p",
+"from": "system font (scene 3207) glyph 0xde"
+},
+"000000000000000000000078008800880088007800080008": {
+"char": "q",
+"from": "system font (scene 3207) glyph 0xdf"
+},
+"0000000000000000000000a000c000800080008000800000": {
+"char": "r",
+"from": "system font (scene 3207) glyph 0xe0"
+},
+"000000000000000000000070008800400030008800700000": {
+"char": "s",
+"from": "system font (scene 3207) glyph 0xe1"
+},
+"0000000000000040004000e0004000400040004000200000": {
+"char": "t",
+"from": "system font (scene 3207) glyph 0xe2"
+},
+"000000000000000000000088008800880088009800680000": {
+"char": "u",
+"from": "system font (scene 3207) glyph 0xe3"
+},
+"000000000000000000000088008800500050002000200000": {
+"char": "v",
+"from": "system font (scene 3207) glyph 0xe4"
+},
+"00000000000000000000009200aa00aa00aa004400440000": {
+"char": "w",
+"from": "system font (scene 3207) glyph 0xe5"
+},
+"000000000000000000000088005000200020005000880000": {
+"char": "x",
+"from": "system font (scene 3207) glyph 0xe6"
+},
+"0000000000000000000000880088005000500020002000c0": {
+"char": "y",
+"from": "system font (scene 3207) glyph 0xe7"
+},
+"0000000000000000000000f0001000200040008000f00000": {
+"char": "z",
+"from": "system font (scene 3207) glyph 0xe8"
+},
+"000000000000000000600060000000000000000000000000": {
+"char": "・",
+"from": "system font (scene 3207) glyph 0xe9"
+},
+"000000000000000000000060006000000000000000000000": {
+"char": "・",
+"from": "system font (scene 3207) glyph 0xea"
+},
+"0000000e0011001100020004000400000004000400000000": {
+"char": "?",
+"from": "system font (scene 3207) glyph 0xeb"
+},
+"000000700088008800480010002000200000002000200000": {
+"char": "?",
+"from": "system font (scene 3207) glyph 0xec"
+},
+"000000040004000400040004000000000004000400000000": {
+"char": "!",
+"from": "system font (scene 3207) glyph 0xed"
+},
+"000000c000c000c000c000c000800000000000c000c00000": {
+"char": "!",
+"from": "system font (scene 3207) glyph 0xee"
+},
+"008000400040002000200020002000200040004000800000": {
+"char": ")",
+"from": "system font (scene 3207) glyph 0xef"
+},
+"008000400020002000100010001000200020004000800000": {
+"char": ")",
+"from": "system font (scene 3207) glyph 0xf0"
+},
+"00e000200020002000200020002000200020002000e00000": {
+"char": "]",
+"from": "system font (scene 3207) glyph 0xf1"
+},
+"000000800040002000100008001000200040008000000000": {
+"char": ">",
+"from": "system font (scene 3207) glyph 0xf3"
+},
+"000000000030000c0003c0000003000c0030000000000000": {
+"char": ">",
+"from": "system font (scene 3207) glyph 0xf4"
+},
+"0000000000380028002800280028002800e8008800f80000": {
+"char": "』",
+"from": "system font (scene 3207) glyph 0xf5"
+},
+"001000200020004000400040004000400020002000100000": {
+"char": "(",
+"from": "system font (scene 3207) glyph 0xf6"
+},
+"000800100020002000400040004000200020001000080000": {
+"char": "(",
+"from": "system font (scene 3207) glyph 0xf7"
+},
+"007000400040004000400040004000400040004000700000": {
+"char": "[",
+"from": "system font (scene 3207) glyph 0xf8"
+},
+"003800200020002000200020002000200020002000380000": {
+"char": "[",
+"from": "system font (scene 3207) glyph 0xf9"
+},
+"000000080010002000400080004000200010000800000000": {
+"char": "<",
+"from": "system font (scene 3207) glyph 0xfa"
+},
+"000000008001000600180060001800068001000000000000": {
+"char": "<",
+"from": "system font (scene 3207) glyph 0xfb"
+},
+"00f8008800b800a000a000a000a000a000e0000000000000": {
+"char": "『",
+"from": "system font (scene 3207) glyph 0xfc"
+},
+"000000000000000000000000000000000000000000000000": {
+"char": " ",
+"from": "system font (scene 3207) glyph 0xfd"
+},
+"00000000000000f80000000000f800000000000000000000": {
+"char": "=",
+"from": "system font (scene 3207) glyph 0xfe"
+},
+"000000000000008000000000000000800000000000000000": {
+"char": ":",
+"from": "system font (scene 3207) glyph 0xff"
+},
+"000000000000008000000000000000800080000000000000": {
+"char": ";",
+"from": "system font (scene 3207) glyph 0x100"
+},
+"0000000000000000000000000000000000c000c000400080": {
+"char": ",",
+"from": "system font (scene 3207) glyph 0x102"
+},
+"000000080008001000100020002000400040008000800000": {
+"char": "/",
+"from": "system font (scene 3207) glyph 0x103"
+},
+"00c000c00040008000000000000000000000000000000000": {
+"char": "'",
+"from": "system font (scene 3207) glyph 0x105"
+},
+"8042a02ac0068002c0e6a02a8022a024e0280050e08f0000": {
+"char": "逃",
+"from": "system font (scene 3207) glyph 0x106"
+},
+"c0478020e0072005e0e72025e027202560250050e08f0000": {
+"char": "通",
+"from": "system font (scene 3207) glyph 0x107"
+},
+"40448024e0ff2091001f0004c07f40444044c04400040000": {
+"char": "常",
+"from": "system font (scene 3207) glyph 0x108"
+},
+"e04e2022e00e8008e0ee8022c0278022e02f4054e08f0000": {
+"char": "選",
+"from": "system font (scene 3207) glyph 0x109"
+},
+"0020e02720f42024e027803480e480244024402820680000": {
+"char": "択",
+"from": "system font (scene 3207) glyph 0x10a"
+},
+"80a8a00080f8e0ab80f8a0a8a0f8402040f8c02020210000": {
+"char": "戦",
+"from": "system font (scene 3207) glyph 0x10b"
+},
+"e0f12091e0f12080a0bce083a0bca0a5a0bca094a0b90000": {
+"char": "闘",
+"from": "system font (scene 3207) glyph 0x10c"
+},
+"4075c0578052e07f40542059c07740514052409280b40000": {
+"char": "勝",
+"from": "system font (scene 3207) glyph 0x10d"
+},
+"001e0022807f8020803f8020803f8020803f802040400000": {
+"char": "負",
+"from": "system font (scene 3207) glyph 0x10e"
+},
+"00040004e0ff0004000e001580244044209f000400040000": {
+"char": "本",
+"from": "system font (scene 3207) glyph 0x10f"
+},
+"00040004c07f000480240015e0ff000e0015802460c40000": {
+"char": "来",
+"from": "system font (scene 3207) glyph 0x110"
+},
+"00208023803a804a80ca8052a052e03400200058e0870000": {
+"char": "処",
+"from": "system font (scene 3207) glyph 0x111"
+},
+"c00740f5c027402540f5c0270021c03700e10001e00f0000": {
+"char": "理",
+"from": "system font (scene 3207) glyph 0x112"
+},
+"003c000400040004000a000a001100118020404020800000": {
+"char": "入",
+"from": "system font (scene 3207) glyph 0x113"
+},
+"0004e0ff0009404920492093000000044052a050809f0000": {
+"char": "恋",
+"from": "system font (scene 3207) glyph 0x114"
+},
+"c07f8024e0ffa0944052808f0010003f00d1000ee0f10000": {
+"char": "愛",
+"from": "system font (scene 3207) glyph 0x115"
+},
+"0002e07f8048e07f8048804f0040805f80480087e0b80000": {
+"char": "度",
+"from": "system font (scene 3207) glyph 0x116"
+},
+"00080008e0ff00080008c01f4014802200218042608c0000": {
+"char": "友",
+"from": "system font (scene 3207) glyph 0x117"
+},
+"0021c02700b1c0a700a1e02f4024c0274024c02740240000": {
+"char": "情",
+"from": "system font (scene 3207) glyph 0x118"
+},
+"803f8020803f8020e0ff0048c07f404a805980ea600c0000": {
+"char": "最",
+"from": "system font (scene 3207) glyph 0x119"
+},
+"0004e0ff0011001f0000e0ff2080209f2091209f60800000": {
+"char": "高",
+"from": "system font (scene 3207) glyph 0x11a"
+},
+"0021e02f0041c04b40cac04b404a404ac04b0048e04f0000": {
+"char": "値",
+"from": "system font (scene 3207) glyph 0x11b"
+},
+"00000000000400040004803f000400040004000000000000": {
+"char": "＋",
+"from": "system font (scene 3207) glyph 0x11c"
+},
+"0000000c0014001400240044008400ff0004000400000000": {
+"char": "４",
+"from": "system font (scene 3207) glyph 0x11d"
+},
+"0000007c008200820002001c000200820082007c00000000": {
+"char": "３",
+"from": "system font (scene 3207) glyph 0x11e"
+},
+"0000003c004200820002000c00300040008000fe00000000": {
+"char": "２",
+"from": "system font (scene 3207) glyph 0x11f"
+},
+"000000080078000800080008000800080008000800000000": {
+"char": "１",
+"from": "system font (scene 3207) glyph 0x120"
+},
+"00000000000000000000803f000000000000000000000000": {
+"char": "一",
+"from": "system font (scene 3207) glyph 0x121"
+},
+"c020002f00490049e0cf004900498048a04e6040204f0000": {
+"char": "低",
+"from": "system font (scene 3207) glyph 0x122"
+},
+"e04f20282008e08f0048000a200ac04b004a2092e0930000": {
+"char": "泥",
+"from": "system font (scene 3207) glyph 0x123"
+},
+"805280fa8052a026c0fa80aa80fa802280faa022e0220000": {
+"char": "靴",
+"from": "system font (scene 3207) glyph 0x124"
+},
+"0084e04720090001802260cc0000c07f404a404ae0ff0000": {
+"char": "盗",
+"from": "system font (scene 3207) glyph 0x125"
+},
+"a0e080a0e0ef80a080e4a0a4a0ae40e4c00440a120a20000": {
+"char": "賊",
+"from": "system font (scene 3207) glyph 0x126"
+},
+"8003003c0004c07f00040004e0ff000400040004000c0000": {
+"char": "手",
+"from": "system font (scene 3207) glyph 0x127"
+},
+"80f38002a0f2e00400f0c00740f2400280f1409220f40000": {
+"char": "設",
+"from": "system font (scene 3207) glyph 0x128"
+},
+"0004e0ff20800000c07f00040024c0270024005ce0870000": {
+"char": "定",
+"from": "system font (scene 3207) glyph 0x129"
+},
+"00000000000000008000c0ff000000000000000000000000": {
+"char": "一",
+"from": "system font (scene 3207) glyph 0x12a"
+},
+"00f9e0a100fac0a100f8803f8020803f8020803f2012e0e3": {
+"char": "覧",
+"from": "system font (scene 3207) glyph 0x12b"
+},
+"0004000a0011802060df0004803f000480240015c07f0000": {
+"char": "金",
+"from": "system font (scene 3207) glyph 0x12c"
+},
+"40e28004e0ef800480e4e00780e4e00780e480a4e0e70000": {
+"char": "誰",
+"from": "system font (scene 3207) glyph 0x12d"
+},
+"00fcc04b407a404ac0fb0008c07f0004803f0004e0ff0000": {
+"char": "聖",
+"from": "system font (scene 3207) glyph 0x12e"
+},
+"0020e02f80f080200071406320ad00a10021002100210000": {
+"char": "杯",
+"from": "system font (scene 3207) glyph 0x12f"
+},
+"0004000a0011802060df00040004803f00040004c07f0000": {
+"char": "全",
+"from": "system font (scene 3207) glyph 0x130"
+},
+"803f8020c07f4040c07f4040c07f4040c07f802060c00000": {
+"char": "員",
+"from": "system font (scene 3207) glyph 0x131"
+},
+"00210021003d0047804540a9201900110011002100410000": {
+"char": "外",
+"from": "system font (scene 3207) glyph 0x132"
+},
+"0004000400040004000a000a001100118020404020800000": {
+"char": "人",
+"from": "system font (scene 3207) glyph 0x133"
+},
+"00a90021e0f9402340a9404140fd80488048403120ca0000": {
+"char": "数",
+"from": "system font (scene 3207) glyph 0x134"
+},
+"00210021e04f004180c3404520490041c047004100410000": {
+"char": "体",
+"from": "system font (scene 3207) glyph 0x135"
+},
+"00080008c0ff400840084008401040104020404080810000": {
+"char": "力",
+"from": "system font (scene 3207) glyph 0x136"
+},
+"0002e07f8048e07fc05da06ac05f4052c05fa08ae0b30000": {
+"char": "魔",
+"from": "system font (scene 3207) glyph 0x137"
+},
+"e0ff20802080209f209120912091209f20802080e0ff0000": {
+"char": "回",
+"from": "system font (scene 3207) glyph 0x138"
+},
+"0044e08f4024c04740c4c0470042c047404a8041604e0000": {
+"char": "復",
+"from": "system font (scene 3207) glyph 0x139"
+},
+"00fce04b20792049207940494049807880c84009200a0000": {
+"char": "取",
+"from": "system font (scene 3207) glyph 0x13a"
+},
+"c0274044c0974024e04f80c0e05f80408044804080410000": {
+"char": "得",
+"from": "system font (scene 3207) glyph 0x13b"
+},
+"00120012c0ff409240924092c0ff409240924092c0ff0000": {
+"char": "曲",
+"from": "system font (scene 3207) glyph 0x13c"
+},
+"e0ff000200040004800c403420c400040004000400040000": {
+"char": "不",
+"from": "system font (scene 3207) glyph 0x13d"
+},
+"0004e0ff208000080008e0ff00110021003a000fc0700000": {
+"char": "安",
+"from": "system font (scene 3207) glyph 0x13e"
+},
+"0001e0ef40a480a2e0ef00a0c0a740a4c0e74004c0070000": {
+"char": "暗",
+"from": "system font (scene 3207) glyph 0x13f"
+},
+"0004c07f000e803560c48024e0fb8020c071a0aa80200000": {
+"char": "森",
+"from": "system font (scene 3207) glyph 0x140"
+},
+"0021404280964021e04f00c2c0434046804a8041604e0000": {
+"char": "後",
+"from": "system font (scene 3207) glyph 0x141"
+},
+"8044e05f004380e44048a0570040c06f40c84008c00f0000": {
+"char": "塔",
+"from": "system font (scene 3207) glyph 0x142"
+},
+"40212021e02f80e88028a02ea02a402ac0d2401520220000": {
+"char": "城",
+"from": "system font (scene 3207) glyph 0x143"
+},
+"0041c0274005e00f40e4c0274024c02740242058e08f0000": {
+"char": "追",
+"from": "system font (scene 3207) glyph 0x144"
+},
+"00f10091e09780f28022a026a0b280a280a280b480e50000": {
+"char": "跡",
+"from": "system font (scene 3207) glyph 0x145"
+},
+"0000c07f000000000000803f0000000000000000e0ff0000": {
+"char": "三",
+"from": "system font (scene 3207) glyph 0x146"
+},
+"000100f1c09700910091e097009180f34005200900010000": {
+"char": "味",
+"from": "system font (scene 3207) glyph 0x147"
+},
+"0021c0474094c0674044c0f70021a0ad40a520a900230000": {
+"char": "線",
+"from": "system font (scene 3207) glyph 0x148"
+},
+"0004e0ff0004c07f0000c07f4044c07f0040004000800000": {
+"char": "声",
+"from": "system font (scene 3207) glyph 0x149"
+},
+"8003003c80080031000a4004e0ff20048024404420840000": {
+"char": "系",
+"from": "system font (scene 3207) glyph 0x14a"
+},
+"80f7802480268025a034e0c8000000044052a050809f0000": {
+"char": "恐",
+"from": "system font (scene 3207) glyph 0x14b"
+},
+"00210021e0b700a280a2e027a02aa022a022e02280200000": {
+"char": "怖",
+"from": "system font (scene 3207) glyph 0x14c"
+},
+"00040004e0ff00080008800f800880108010802000430000": {
+"char": "方",
+"from": "system font (scene 3207) glyph 0x14d"
+},
+"c040002700040004e0e780248024802880280050e08f0000": {
+"char": "近",
+"from": "system font (scene 3207) glyph 0x14e"
+},
+"0001c0e700a1e0af40e040a0e0af40a440e24000c0000000": {
+"char": "時",
+"from": "system font (scene 3207) glyph 0x14f"
+},
+"0021e02f0041e04f20c9e04f004100450042804560580000": {
+"char": "使",
+"from": "system font (scene 3207) glyph 0x150"
+},
+"803f0001000a0004e0ff40048004000400040004001c0000": {
+"char": "予",
+"from": "system font (scene 3207) glyph 0x151"
+},
+"80200011e0ff00004078404a407a404a407a4048c0580000": {
+"char": "前",
+"from": "system font (scene 3207) glyph 0x152"
+},
+"0022002200420042e0df00420042004200420042c04f0000": {
+"char": "仕",
+"from": "system font (scene 3207) glyph 0x153"
+},
+"40248022e0ef0021e02f0071e06f00a1a02b402520290000": {
+"char": "様",
+"from": "system font (scene 3207) glyph 0x154"
+},
+"0011e0ff0011000000110091e057001100510091e0170000": {
+"char": "荘",
+"from": "system font (scene 3207) glyph 0x155"
+},
+"4024e07f0041005de04b407d4055405d809440bd20060000": {
+"char": "厳",
+"from": "system font (scene 3207) glyph 0x156"
+},
+"0021804240942068804300f0c02700a900aa40aaa0270000": {
+"char": "絵",
+"from": "system font (scene 3207) glyph 0x157"
+},
+"0042c02f4002e09f4042c00f0002c04f0042e09f00820000": {
+"char": "津",
+"from": "system font (scene 3207) glyph 0x158"
+},
+"e02720fa402180f860ab00f880a8e0fb802080f8e0270000": {
+"char": "軽",
+"from": "system font (scene 3207) glyph 0x159"
+},
+"0004c07f80200011e0ff0000803f8020803f8020803f0000": {
+"char": "音",
+"from": "system font (scene 3207) glyph 0x15a"
+},
+"e09f0052c0174094c0574014c0170051405520a900a30000": {
+"char": "源",
+"from": "system font (scene 3207) glyph 0x15b"
+},
+"80208020e05f804080c08048804480408040804080410000": {
+"char": "付",
+"from": "system font (scene 3207) glyph 0x15c"
+},
+"e07f2040e07f0042c05f4052e07f2062a0a220af60200000": {
+"char": "属",
+"from": "system font (scene 3207) glyph 0x15d"
+},
+"0000007e0041004100410041007e00400040004000000000": {
+"char": "Ｐ",
+"from": "system font (scene 3207) glyph 0x15e"
+},
+"0000003c004200410020001c000200410021001e00000000": {
+"char": "Ｓ",
+"from": "system font (scene 3207) glyph 0x15f"
+},
+"e07f20442044e07f20442044e07f204420442084e0840000": {
+"char": "用",
+"from": "system font (scene 3207) glyph 0x160"
+},
+"0010003e00e200140019e0e32004401a80010003001c0000": {
+"char": "多",
+"from": "system font (scene 3207) glyph 0x161"
+},
+"00110011802040402080803f800880088010802000430000": {
+"char": "分",
+"from": "system font (scene 3207) glyph 0x162"
+},
+"8027805080878070e02f00f1a02940a540a5202900e30000": {
+"char": "緑",
+"from": "system font (scene 3207) glyph 0x163"
+},
+"20f54010e01720f5e0872085e0f70091e017001100610000": {
+"char": "弾",
+"from": "system font (scene 3207) glyph 0x164"
+},
+"c07f4044c07f40444044c07f000000044052a050809f0000": {
+"char": "思",
+"from": "system font (scene 3207) glyph 0x165"
+},
+"00020002e07f004000420042004280444044c088209f0000": {
+"char": "広",
+"from": "system font (scene 3207) glyph 0x166"
+},
+"0022002ac04a404b40ce405a404ac04a00482048e04f0000": {
+"char": "他",
+"from": "system font (scene 3207) glyph 0x167"
+},
+"0004000400040004802440242044208400040004000c0000": {
+"char": "小",
+"from": "system font (scene 3207) glyph 0x168"
+},
+"0004000400040004c00700040004000400040004e0ff0000": {
+"char": "上",
+"from": "system font (scene 3207) glyph 0x169"
+},
+"00f9e0570071e057a052a072e057005080f2201aa0130000": {
+"char": "聴",
+"from": "system font (scene 3207) glyph 0x16a"
+},
+"00210021e04f204920c92049e04f00410041004100410000": {
+"char": "仲",
+"from": "system font (scene 3207) glyph 0x16b"
+},
+"e0fb208ae0fb208ae0fb2080209f2091209f2091609f0000": {
+"char": "間",
+"from": "system font (scene 3207) glyph 0x16c"
+},
+"00420022c00f40824042e01f000200450045808860b00000": {
+"char": "決",
+"from": "system font (scene 3207) glyph 0x16d"
+},
+"4001e07f0041405d8054a09d600200044052a050809f0000": {
+"char": "感",
+"from": "system font (scene 3207) glyph 0x16e"
+},
+"0004e0ff000a404a20960028000f00190066001be0e00000": {
+"char": "変",
+"from": "system font (scene 3207) glyph 0x16f"
+},
+"e0ff0004803f8024803f8024803f00240018002ce0c30000": {
+"char": "更",
+"from": "system font (scene 3207) glyph 0x170"
+},
+"80440029e08f0059c00f0049e08f0004e0ff000400040000": {
+"char": "準",
+"from": "system font (scene 3207) glyph 0x171"
+},
+"8022e02f8042e04f00c8e04ba04ae04ba04ae053a0520000": {
+"char": "備",
+"from": "system font (scene 3207) glyph 0x172"
+},
+"0000003e0041808080808080808080800041003e00000000": {
+"char": "○",
+"from": "system font (scene 3207) glyph 0x173"
+},
+"0000008200840088009000a800c800840082008100000000": {
+"char": "Ｋ",
+"from": "system font (scene 3207) glyph 0x174"
+},
+"00240024c07f00840004e0ff0000803f80208020803f0000": {
+"char": "告",
+"from": "system font (scene 3207) glyph 0x175"
+},
+"00040008c07f404040404040c07f404040404040c07f0000": {
+"char": "白",
+"from": "system font (scene 3207) glyph 0x176"
+},
+"001e0022c0ff4044c07f4044c07f404040404080c0810000": {
+"char": "角",
+"from": "system font (scene 3207) glyph 0x177"
+},
+"000000000010001000100010001000100010001000f00000": {
+"char": "」",
+"from": "system font (scene 3207) glyph 0x178"
+},
+"0004404480240004c07f00040004e0ff0004000400040000": {
+"char": "半",
+"from": "system font (scene 3207) glyph 0x179"
+},
+"00e000800080008000800080008000800080008000000000": {
+"char": "「",
+"from": "system font (scene 3207) glyph 0x17a"
+},
+"000000200020002000200020002000200020002000e00000": {
+"char": "」",
+"from": "system font (scene 3207) glyph 0x17b"
+},
+"8031c07be0ffe0ffe0ffc07fc07f803f001f000e00040000": {
+"char": "♥",
+"from": "system font (scene 3207) glyph 0x17c"
+},
+"0021c04140928066804140f2202580a800a800a980200000": {
+"char": "終",
+"from": "system font (scene 3207) glyph 0x17d"
+},
+"402080fb00520052e0fb402240fa4022407440a440200000": {
+"char": "新",
+"from": "system font (scene 3207) glyph 0x17e"
+},
+"807f8040804080408040807f8040804080408040807f0000": {
+"char": "日",
+"from": "system font (scene 3207) glyph 0x17f"
+},
+"e02120fd4049804940fd2001200120fdc085008500fd0000": {
+"char": "部",
+"from": "system font (scene 3207) glyph 0x180"
+},
+"40404040404840444040404080408048407120c2200c0000": {
+"char": "以",
+"from": "system font (scene 3207) glyph 0x181"
+},
+"00220042e0932064204020f2202120a820a820a8c0200000": {
+"char": "約",
+"from": "system font (scene 3207) glyph 0x182"
+},
+"0004e0ff4044c07f4044c07f8000e0ff8020801080010000": {
+"char": "専",
+"from": "system font (scene 3207) glyph 0x183"
+},
+"e0ff00040004c07f4044c07f4044e0ff40404040c0400000": {
+"char": "再",
+"from": "system font (scene 3207) glyph 0x184"
+},
+"e0fb208ae0fb208ae0fb2080209f208a209f208a60920000": {
+"char": "開",
+"from": "system font (scene 3207) glyph 0x185"
+},
+"0041004100f24052a05700900090c0d740244054c0870000": {
+"char": "始",
+"from": "system font (scene 3207) glyph 0x186"
+},
+"0000c07f80000001000600040004000400040004000c0000": {
+"char": "了",
+"from": "system font (scene 3207) glyph 0x187"
+},
+"0004e0ff2084c07f0004c07f0004e0ff000a803160c00000": {
+"char": "実",
+"from": "system font (scene 3207) glyph 0x188"
+},
+"0020c04700900020e04f80c0804080408040804080410000": {
+"char": "行",
+"from": "system font (scene 3207) glyph 0x189"
+},
+"00040004c07f00040004e0ff000e0015802460c400040000": {
+"char": "未",
+"from": "system font (scene 3207) glyph 0x18a"
+},
+"c07f404ac07f0004e0ff0004809f8090809f8090e0ff0000": {
+"char": "置",
+"from": "system font (scene 3207) glyph 0x18b"
+},
+"0000000080200011000a0004000a00118020000000000000": {
+"char": "×",
+"from": "system font (scene 3207) glyph 0x18c"
+},
+"000000000000006000600000000000000060006000000000": {
+"char": "：",
+"from": "system font (scene 3207) glyph 0x18d"
+},
+"0020e02f4040404040ce404a404a404e40404040c0400000": {
+"char": "何",
+"from": "system font (scene 3207) glyph 0x18e"
+},
+"0041e02f400480828043601cc0074044c047408440880000": {
+"char": "済",
+"from": "system font (scene 3207) glyph 0x18f"
+},
+"000e803140404040208020802080404040408031000e0000": {
+"char": "○",
+"from": "menu font (file 3007) glyph 0xf"
+},
+"000e803fc07fc07fe0ffe0ffe0ffc07fc07f803f000e0000": {
+"char": "●",
+"from": "menu font (file 3007) glyph 0x10"
+},
+"0000007f004000400040007e004000400040007f00000000": {
+"char": "E",
+"from": "menu font (file 3007) glyph 0x11"
+},
+"00040004000a000ae0fbc06000110015802a803180200000": {
+"char": "☆",
+"from": "menu font (file 3007) glyph 0x12"
+},
+"00040004000e000ee0ffc07f001f001f803b803180200000": {
+"char": "★",
+"from": "menu font (file 3007) glyph 0x13"
+},
+"00040006000580048004800400050004000c001c00180000": {
+"char": "♪",
+"from": "menu font (file 3007) glyph 0x14"
+},
+"00004060809000910092c064200920112021c04000000000": {
+"char": "%",
+"from": "menu font (file 3007) glyph 0x15"
+},
+"0000001800180024002400240042007e0042008100000000": {
+"char": "A",
+"from": "menu font (file 3007) glyph 0x17"
+},
+"0000007e004100410041007e004100410041007e00000000": {
+"char": "B",
+"from": "menu font (file 3007) glyph 0x18"
+},
+"0000003c0042008100800080008000810042003c00000000": {
+"char": "C",
+"from": "menu font (file 3007) glyph 0x19"
+},
+"0000007c0042004100410041004100410042007c00000000": {
+"char": "D",
+"from": "menu font (file 3007) glyph 0x1a"
+},
+"0000007e0040004000400078004000400040004000000000": {
+"char": "F",
+"from": "menu font (file 3007) glyph 0x1b"
+},
+"0000001c0022004100400047004100410023001d00000000": {
+"char": "G",
+"from": "menu font (file 3007) glyph 0x1c"
+},
+"00000041004100410041007f004100410041004100000000": {
+"char": "H",
+"from": "menu font (file 3007) glyph 0x1d"
+},
+"000000e0004000400040004000400040004000e000000000": {
+"char": "I",
+"from": "menu font (file 3007) glyph 0x1e"
+},
+"000000040004000400040004008400840084007800000000": {
+"char": "J",
+"from": "menu font (file 3007) glyph 0x1f"
+},
+"000000400040004000400040004000400040007f00000000": {
+"char": "L",
+"from": "menu font (file 3007) glyph 0x21"
+},
+"0000c060c060405140514051404a404a4044404400000000": {
+"char": "M",
+"from": "menu font (file 3007) glyph 0x22"
+},
+"000000410061005100510049004500450043004100000000": {
+"char": "N",
+"from": "menu font (file 3007) glyph 0x23"
+},
+"0000003e0041808080808080808480820041803e00000000": {
+"char": "Q",
+"from": "menu font (file 3007) glyph 0x26"
+},
+"0000007e004100410041007e004400420041004100000000": {
+"char": "R",
+"from": "menu font (file 3007) glyph 0x27"
+},
+"000000fe0010001000100010001000100010001000000000": {
+"char": "T",
+"from": "menu font (file 3007) glyph 0x29"
+},
+"000000410041004100410041004100410022001c00000000": {
+"char": "U",
+"from": "menu font (file 3007) glyph 0x2a"
+},
+"000000010082008200440044004400280028001000000000": {
+"char": "V",
+"from": "menu font (file 3007) glyph 0x2b"
+},
+"0000208420844044404a404a802a802a8031001100000000": {
+"char": "W",
+"from": "menu font (file 3007) glyph 0x2c"
+},
+"000000810042002400180018001800240042008100000000": {
+"char": "X",
+"from": "menu font (file 3007) glyph 0x2d"
+},
+"000000010082004400280028001000100010001000000000": {
+"char": "Y",
+"from": "menu font (file 3007) glyph 0x2e"
+},
+"000000fe000200040008001000200040008000fe00000000": {
+"char": "Z",
+"from": "menu font (file 3007) glyph 0x2f"
+},
+"000000380044008200820082008200820044003800000000": {
+"char": "0",
+"from": "menu font (file 3007) glyph 0x30"
+},
+"000000fe0080008000bc00c2000200820042003c00000000": {
+"char": "5",
+"from": "menu font (file 3007) glyph 0x35"
+},
+"0000003c0042008000bc00c2008200820082007c00000000": {
+"char": "6",
+"from": "menu font (file 3007) glyph 0x36"
+},
+"0000007e0002000400040004000800080008001000000000": {
+"char": "7",
+"from": "menu font (file 3007) glyph 0x37"
+},
+"0000007c008200820082007c008200820082007c00000000": {
+"char": "8",
+"from": "menu font (file 3007) glyph 0x38"
+},
+"000000780084008200820086007a00020084007800000000": {
+"char": "9",
+"from": "menu font (file 3007) glyph 0x39"
+},
+"000000000000c07f00000000c07f00000000000000000000": {
+"char": "=",
+"from": "menu font (file 3007) glyph 0x3b"
+},
+"000000000000006000600000000000000060002000400000": {
+"char": ";",
+"from": "menu font (file 3007) glyph 0x3e"
+},
+"000000000000000000000000000000000060002000400000": {
+"char": ",",
+"from": "menu font (file 3007) glyph 0x40"
+},
+"000000000000000000000000000000000060006000000000": {
+"char": ".",
+"from": "menu font (file 3007) glyph 0x41"
+},
+"200040008000000100020004000800100020004000800000": {
+"char": "/",
+"from": "menu font (file 3007) glyph 0x43"
+},
+"000000000000000000780004003c00440044003c00000000": {
+"char": "a",
+"from": "menu font (file 3007) glyph 0x44"
+},
+"0000004000400040005c0062004200420062005c00000000": {
+"char": "b",
+"from": "menu font (file 3007) glyph 0x45"
+},
+"000000000000000000380044004000400044003800000000": {
+"char": "c",
+"from": "menu font (file 3007) glyph 0x46"
+},
+"0000000200020002003a0046004200420046003a00000000": {
+"char": "d",
+"from": "menu font (file 3007) glyph 0x47"
+},
+"000000000000000000380044007c00400044003800000000": {
+"char": "e",
+"from": "menu font (file 3007) glyph 0x48"
+},
+"000000300040004000f00040004000400040004000000000": {
+"char": "f",
+"from": "menu font (file 3007) glyph 0x49"
+},
+"0000000000000000007c008800880070008000f800840078": {
+"char": "g",
+"from": "menu font (file 3007) glyph 0x4a"
+},
+"000000400040004000580064004400440044004400000000": {
+"char": "h",
+"from": "menu font (file 3007) glyph 0x4b"
+},
+"000000400040000000400040004000400040004000000000": {
+"char": "i",
+"from": "menu font (file 3007) glyph 0x4c"
+},
+"000000400040000000400040004000400040004000400080": {
+"char": "j",
+"from": "menu font (file 3007) glyph 0x4d"
+},
+"000000400040004000480050006000500048004400000000": {
+"char": "k",
+"from": "menu font (file 3007) glyph 0x4e"
+},
+"000000400040004000400040004000400040004000000000": {
+"char": "l",
+"from": "menu font (file 3007) glyph 0x4f"
+},
+"000000000000000080594066404440444044404400000000": {
+"char": "m",
+"from": "menu font (file 3007) glyph 0x50"
+},
+"000000000000000000580064004400440044004400000000": {
+"char": "n",
+"from": "menu font (file 3007) glyph 0x51"
+},
+"0000000000000000003c0042004200420042003c00000000": {
+"char": "o",
+"from": "menu font (file 3007) glyph 0x52"
+},
+"0000000000000000005c0062004200420062005c00400040": {
+"char": "p",
+"from": "menu font (file 3007) glyph 0x53"
+},
+"0000000000000000003a0046004200420046003a00020002": {
+"char": "q",
+"from": "menu font (file 3007) glyph 0x54"
+},
+"000000000000000000580060004000400040004000000000": {
+"char": "r",
+"from": "menu font (file 3007) glyph 0x55"
+},
+"000000000000000000780084006000180084007800000000": {
+"char": "s",
+"from": "menu font (file 3007) glyph 0x56"
+},
+"000000000040004000f00040004000400040003000000000": {
+"char": "t",
+"from": "menu font (file 3007) glyph 0x57"
+},
+"00000000000000000044004400440044004c003400000000": {
+"char": "u",
+"from": "menu font (file 3007) glyph 0x58"
+},
+"000000000000000000880088008800500050002000000000": {
+"char": "v",
+"from": "menu font (file 3007) glyph 0x59"
+},
+"000000000000000080888088005500550055002200000000": {
+"char": "w",
+"from": "menu font (file 3007) glyph 0x5a"
+},
+"000000000000000000840048003000300048008400000000": {
+"char": "x",
+"from": "menu font (file 3007) glyph 0x5b"
+},
+"0000000000000000008800880088005000500020002000c0": {
+"char": "y",
+"from": "menu font (file 3007) glyph 0x5c"
+},
+"000000000000000000f8000800100020004000f800000000": {
+"char": "z",
+"from": "menu font (file 3007) glyph 0x5d"
+},
+"0000000000000020002000f8002000200000000000000000": {
+"char": "+",
+"from": "menu font (file 3007) glyph 0x8e"
+},
+"00000000004000a400a80050002800540094000800000000": {
+"char": "%",
+"from": "menu font (file 3007) glyph 0x90"
+},
+"006000200040000000000000000000000000000000000000": {
+"char": "'",
+"from": "menu font (file 3007) glyph 0x9b"
+},
+"0004000e0015000400040004000400040004000400040000": {
+"char": "↑",
+"from": "scene custom glyph (first seen scene 3224 glyph 0x106)"
+},
+"000400040004000400040004000400040015000e00040000": {
+"char": "↓",
+"from": "scene custom glyph (first seen scene 3224 glyph 0x107)"
+},
+"00000000000080004000e0ff400080000000000000000000": {
+"char": "→",
+"from": "scene custom glyph (first seen scene 3224 glyph 0x108)"
+},
+"00000000000000200040e0ff004000200000000000000000": {
+"char": "←",
+"from": "scene custom glyph (first seen scene 3225 glyph 0x106)"
+},
+"0048009000d8000000000000000000000000000000000000": {
+"char": "“",
+"from": "scene custom glyph (first seen scene 3254 glyph 0x114)"
+},
+"00d800480090000000000000000000000000000000000000": {
+"char": "”",
+"from": "scene custom glyph (first seen scene 3254 glyph 0x115)"
+},
+"000000300048004800300020005400880088009400640000": {
+"char": "&",
+"from": "scene custom glyph (first seen scene 3265 glyph 0x114)"
+},
+"0000000000000000c0ccc0cc000000000000000000000000": {
+"char": "…",
+"from": "scene custom glyph (first seen scene 3329 glyph 0x114)"
+},
+"0000000e001100110011000e0004803f0004000400040000": {
+"char": "♀",
+"from": "scene custom glyph (first seen scene 3329 glyph 0x115)"
+},
+"0000c007c000400140024034004800440044003800000000": {
+"char": "♂",
+"from": "scene custom glyph (first seen scene 3449 glyph 0x114)"
+},
+"0000c07fc07fc07fc07fc07fc07fc07fc07fc07f00000000": {
+"char": "■",
+"from": "scene custom glyph (first seen scene 3473 glyph 0x114)"
+},
+"00000000002000a800700020007000a80020000000000000": {
+"char": "*",
+"from": "scene custom glyph (first seen scene 3473 glyph 0x115)"
+},
+"00000028002800fc00280048005000fc0050005000500000": {
+"char": "#",
+"from": "scene custom glyph (first seen scene 3473 glyph 0x117)"
+},
+"004000400040004000400040004000400040004000400040": {
+"char": "|",
+"from": "scene custom glyph (first seen scene 3473 glyph 0x118)"
+},
+"007000880000000000000000000000000000000000000000": {
+"char": "~",
+"from": "scene custom glyph (first seen scene 3473 glyph 0x119)"
+},
+"0060004000400040004000c0004000400040004000600000": {
+"char": "{",
+"from": "scene custom glyph (first seen scene 3473 glyph 0x11a)"
+},
+"00000038004400b2008a009a00aa009c0040003c00000000": {
+"char": "@",
+"from": "scene custom glyph (first seen scene 3473 glyph 0x11b)"
+},
+"00c000400040004000400060004000400040004000c00000": {
+"char": "}",
+"from": "scene custom glyph (first seen scene 3473 glyph 0x11c)"
+},
+"006000600040002000000000000000000000000000000000": {
+"char": "‘",
+"from": "scene custom glyph (first seen scene 3473 glyph 0x11d)"
+},
+"007800700060006000400040004000600060007000780000": {
+"char": "【",
+"from": "scene custom glyph (first seen scene 3473 glyph 0x11e)"
+},
+"00f000700030003000100010001000300030007000f00000": {
+"char": "】",
+"from": "scene custom glyph (first seen scene 3473 glyph 0x11f)"
+},
+"00200020c07f404480840004000a000a0011802060c00000": {
+"char": "欠",
+"from": "packed glyph (menu3000 glyph 0x58)"
+},
+"8001803e0015e0ff00158024e0ff8024803f8024803f0000": {
+"char": "番",
+"from": "packed glyph (menu3000 glyph 0x59)"
+},
+"000000000000800c80120021004100424046803900000000": {
+"char": "α",
+"from": "packed glyph (menu3005 glyph 0xa0)"
+},
+"0000c07f4040404040404040404040404040c07f00000000": {
+"char": "□",
+"from": "packed glyph (menu3017 glyph 0x92)"
+},
+"001000200030000000000000000000000000000000000000": {
+"char": "’",
+"from": "packed glyph (item12 glyph 0x1c)"
+},
+"00000006000900090016001100210031002e002000200000": {
+"char": "β",
+"from": "packed glyph (item591 glyph 0x17)"
+},
+"0000000000008031004a0004000400040008000800080000": {
+"char": "γ",
+"from": "packed glyph (item592 glyph 0x17)"
+}
+}
+}

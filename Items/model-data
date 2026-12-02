@@ -1,25 +1,8 @@
 4489 - extracted
 
-Model file
+The item model format is now fully documented in 4489.md (sections "3D Model File" and "Item Textures").
 
-the model file contains the vertices, vertex colours and likely the UV info
-
-there is a header that is 0x2c in size
-
-each header seems to be 4 bytes / 32bit unsigned int
-
-header 1 : normally 2c
-header 2 : offset to vertex data
-header 3 : ?
-header 4 : offset to rgb data / lighting?
-header 5 : uv?
-header 6 : ?
-header 7 : img?
-
-
-
-Vertex data is store in 4 bytes per vertex
-byte 1 : x data
-byte 2 : y data
-byte 3 : z data
-byte 4 : blank
+Corrections to the earlier notes here:
+* vertices are 8 bytes each (s16 x, y, z, pad), not 4 bytes
+* header word 2 is the vertex normals, word 4 the colours (r, g, b, pad), word 5 the UVs (u, v bytes)
+* header word 6 ("img?") is the texture, stored as a standard Sony TIM image

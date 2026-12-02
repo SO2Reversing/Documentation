@@ -96,3 +96,9 @@ graph TD;
 ```
 
 
+
+
+## Back-references before the start of the data
+
+A few files (e.g. the songs in 2646, 2649, 2656, 2678) contain back-references that point before the start of the
+decompressed data. Treat the window as zero-filled: those bytes decompress as 0x00. A position of 0 means 4096.
